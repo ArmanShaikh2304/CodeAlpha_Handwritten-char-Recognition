@@ -97,7 +97,7 @@ The application provides:
 
 ## 🤝 Contributing
 
-Contributions, suggestions, and improvements are always welcome.
+Contributions, suggestions, and improvements are always welcome. 
 
 If you'd like to improve this project:
 
