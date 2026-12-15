@@ -70,7 +70,7 @@ Prediction + Confidence + Probability Chart
 - CSS3
 - JavaScript
 
----
+--- 
 
 ## 📊 Output
 
