@@ -41,7 +41,7 @@ A beginner-friendly **Flask + TensorFlow** web application that recognizes **han
 
 ```text
 Draw Digit
-     │
+     │ 
      ▼
 Canvas Image
      │
